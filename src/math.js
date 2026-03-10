@@ -1,3 +1,3 @@
 module.exports = {
-    // Vem o código das funções de soma, subtração e multiplicação
+    soma: (a, b) => a + b,
 }
